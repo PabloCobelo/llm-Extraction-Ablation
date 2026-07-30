@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+
+# Raw API responses: regenerable, quota-backed, and large.
+# The derived tables and charts in results/ ARE committed.
+cache/
+data/raw/
